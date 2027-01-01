@@ -1,0 +1,99 @@
+{
+  "username": "Tahirimohammed",
+  "name": "TAHIRI",
+  "role": "Final-year SIIA student building AI, Big Data & IoT systems.",
+  "location": "Khouribga, Morocco",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "feat: build P34 IoT supervision & real-time alert platform (FastAPI, Redis, Streamlit)",
+      "date": "2026"
+    },
+    {
+      "message": "docs: study DevOps, GitHub Actions CI/CD & Docker",
+      "date": "2025"
+    },
+    {
+      "message": "feat: ship Driba Coffee Shop & Wissal Shop web apps",
+      "date": "2025"
+    },
+    {
+      "message": "init: start coding & CS journey at FPK / 1337 pool (2024)",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "C",
+    "C++",
+    "JavaScript",
+    "React",
+    "FastAPI",
+    "Streamlit",
+    "MongoDB",
+    "Redis",
+    "Cassandra",
+    "Neo4j",
+    "Hadoop",
+    "Spark",
+    "TensorFlow",
+    "Docker",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "name": "plateforme-iot-alertes",
+      "url": "https://github.com/Tahirimohammed/plateforme-iot-alertes",
+      "description": "Real-time supervision and alerting platform (P34) for connected equipment.",
+      "language": "Python",
+      "tags": ["FastAPI", "Redis", "Streamlit"]
+    },
+    {
+      "name": "Driba-coffee-shop",
+      "url": "https://github.com/Tahirimohammed/Driba-coffee-shop",
+      "description": "Café web app with digital menu, QR code generator and order dashboard.",
+      "language": "JavaScript",
+      "tags": ["Web", "QR Code", "UI"]
+    },
+    {
+      "name": "Wissal-shop-",
+      "url": "https://github.com/Tahirimohammed/Wissal-shop-",
+      "description": "Full-stack e-commerce storefront built for @wissal__creations31.",
+      "language": "JavaScript",
+      "tags": ["Full-Stack", "E-commerce"]
+    },
+    {
+      "name": "Wiqaya",
+      "url": "https://github.com/Tahirimohammed",
+      "description": "e-Health awareness & self-check app with AI pose estimation (Vibe Coding Hackathon '26).",
+      "language": "Python",
+      "tags": ["React", "MongoDB", "MediaPipe"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Tahirimohammed",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mohamed-tahiri-5b6a812ba/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:mohamadtahiri100@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "accent": "#2da44e",
+    "accentDark": "#39d353"
+  }
+}
